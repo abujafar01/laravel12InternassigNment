@@ -1,0 +1,7 @@
+<style>
+@font-face {
+    font-family: 'SolaimanLipi';
+    src: url('{{ public_path('fonts/SolaimanLipi.ttf') }}') format('truetype');
+}
+body { font-family: 'SolaimanLipi', DejaVu Sans, sans-serif; }
+</style>
